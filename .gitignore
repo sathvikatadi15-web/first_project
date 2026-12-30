@@ -1,0 +1,5 @@
+node_modules/
+dist/
+server/passwords.db
+server/passwords.db-shm
+server/passwords.db-wal
